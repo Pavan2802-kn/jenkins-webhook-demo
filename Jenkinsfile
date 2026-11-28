@@ -4,8 +4,8 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building application...'
-                sh 'echo Build completed'
+                echo 'Build completed after GitHub push'
+                sh 'echo Build complet'
             }
         }
 
